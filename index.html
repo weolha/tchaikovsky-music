@@ -1,0 +1,64 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>차이콥스키로 만든 게임 음악</title><meta name="description" content="차이콥스키의 작품 열 편에서 가져온 마흔한 곡. 곡마다 어떤 원곡이 들어갔는지 적었습니다."><meta name="robots" content="noindex">
+<meta property="og:title" content="차이콥스키로 만든 게임 음악"><meta property="og:description" content="마흔한 곡, 그리고 곡마다 들어간 원곡"><meta property="og:image" content="https://weolha.github.io/tchaikovsky-music/og.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23173f3d'/><path d='M13 7v14.2a4 4 0 1 0 2 3.4V12l8-2v8.200a4 4 0 1 0 2 3.4V4z' fill='%23f2c14e'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap">
+<style>
+:root{--bg:#f3f5f1;--ink:#17302e;--sub:#566b68;--line:#cfd8d2;--card:#fff;--c:#1c5a57;--dock:#173f3d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:break-word;padding-bottom:210px}
+h1,h2{font-family:"Gowun Batang",AppleMyungjo,Batang,serif;line-height:1.3;margin:0}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0;padding:0}
+:focus-visible{outline:3px solid #d98b1f;outline-offset:2px}
+header,main,footer{max-width:1060px;margin:auto;padding:0 20px}header{padding-top:56px;padding-bottom:20px}h1{font-size:clamp(30px,6vw,50px)}header p{margin:12px 0 0;color:var(--sub);max-width:36em}
+#works{display:flex;flex-wrap:wrap;gap:6px;margin-top:22px}#works button{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:6px 13px;font-size:14px;min-height:36px}#works [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+section{display:grid;grid-template-columns:230px 1fr;gap:28px;border-top:2px solid var(--c);padding:22px 0 40px}section[hidden]{display:none}
+.land h2{font-size:25px;color:var(--c)}.land p{margin:4px 0 0;font-size:14px;color:var(--sub)}@media(min-width:761px){.land{position:sticky;top:22px;align-self:start}}
+.song{display:grid;grid-template-columns:44px 1fr auto;gap:0 14px;padding:14px 12px;border-bottom:1px solid var(--line);border-radius:8px;scroll-margin:24px}.song:last-child{border-bottom:0}.song[hidden]{display:none}.song.on{background:var(--card);box-shadow:0 0 0 2px var(--c)}
+.go{width:44px;height:44px;border-radius:50%;background:var(--c);color:#fff;display:grid;place-items:center}.go svg{width:18px;height:18px;fill:currentColor}
+.t{text-align:left;width:100%;display:block}.t b{display:block;font-size:18px;line-height:1.4}.t span{color:var(--sub);font-size:14px;display:block}.len{font-size:14px;color:var(--sub);font-variant-numeric:tabular-nums;padding-top:3px;text-align:right}
+dl{margin:9px 0 0;font-size:14px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}dt{color:var(--sub);white-space:nowrap}dd{margin:0}dd div+div{margin-top:2px}dd strong{font-weight:650;color:var(--c)}
+.k{display:inline-block;font-size:12.5px;line-height:1;border:1px solid currentColor;border-radius:4px;padding:4px 6px;color:var(--c);margin-top:9px}.k.new{background:var(--c);border-color:var(--c);color:#fff}.k.mix{background:color-mix(in srgb,var(--c) 14%,transparent);border-color:transparent}
+#dock{position:fixed;inset:auto 0 0;background:var(--dock);color:#eef5f1;padding:12px 20px calc(12px + env(safe-area-inset-bottom))}#dock>div{max-width:1020px;margin:auto}
+.row{display:flex;gap:12px;align-items:baseline}#now{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}#now small{font-weight:400;opacity:.75;margin-left:8px;font-size:14px}#time{font-size:14px;font-variant-numeric:tabular-nums;opacity:.85}
+#pos{display:block;width:100%;height:34px;margin:0;accent-color:#f2c14e;cursor:pointer}.ctl{display:flex;gap:6px;justify-content:center;align-items:center}.ctl button{min-height:42px;padding:0 12px;border-radius:8px;font-size:15px}.ctl button:hover{background:#fff2}#play{background:#f2c14e;color:#17302e;font-weight:700;min-width:84px}#play:hover{background:#f7d27a}
+#secs{display:flex;gap:6px;overflow-x:auto;padding-top:8px;scrollbar-width:none}#secs button{flex:none;border:1px solid #ffffff40;border-radius:6px;padding:4px 10px;font-size:13.5px;min-height:32px}#secs [aria-current=true]{background:#fff;color:#17302e}
+footer{border-top:1px solid var(--line);padding-top:22px;font-size:14px;color:var(--sub)}footer p{margin:0 0 8px}footer a{color:inherit}
+#msg{position:fixed;left:50%;bottom:230px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:8px;padding:8px 16px;font-size:14px;opacity:0;transition:opacity .2s;pointer-events:none}#msg.show{opacity:1}
+@media(max-width:760px){header{padding-top:36px}section{display:block}.land{margin-bottom:10px}.song{padding:14px 6px;gap:0 12px}dl{grid-template-columns:1fr;gap:0}dt{margin-top:6px}#dock{padding-left:14px;padding-right:14px}.ctl{gap:0}.ctl button{padding:0 10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><h1>차이콥스키로 만든 게임 음악</h1><p id="intro"></p><div id="works" role="group" aria-label="들어간 원곡으로 고르기"></div></header>
+<main id="list"></main>
+<footer><p>원곡: 표트르 일리치 차이콥스키 (1840~1893). 저작권이 끝난 곡을 악보에서 옮기고 새로 편곡했습니다.</p><p>악기 소리: <a href="https://github.com/sgossner/VSCO-2-CE">VSCO 2 Community Edition</a>, <a href="https://github.com/sgossner/VCSL">VCSL</a> (CC0), <a href="https://theremin.music.uiowa.edu/MIS.html">University of Iowa Musical Instrument Samples</a>, 첼레스타 stamperadam (Freesound, CC0)</p><p>© 2026 오로지게임즈 (OLO-G Games) · <a href="https://olo-g.com">olo-g.com</a></p></footer>
+<div id="msg" role="status"></div>
+<div id="dock" role="region" aria-label="플레이어"><div><div class="row"><span id="now"></span><span id="time"></span></div><input id="pos" type="range" min="0" max="1000" value="0" aria-label="곡 안의 자리"><div class="ctl"><button id="prev">앞 곡</button><button id="back">−10초</button><button id="play">재생</button><button id="fwd">+10초</button><button id="next">다음 곡</button><button id="share">공유</button></div><div id="secs" aria-label="대목"></div></div></div>
+<audio id="a" preload="none"></audio>
+<script type="module">
+const $=i=>document.getElementById(i),a=$('a'),L=await(await fetch('songs.json')).json(),S=L.flatMap(l=>l.songs.map(s=>(s.land=l.land,s)));
+const C=['#1c5a57','#7a3d74','#3c6b2f','#a03330','#8a5a1c','#31568f','#5a4a43','#1c5a57'],K={copy:'원곡 대목을 옮김',mix:'원곡에 새 부분을 섞음',new:'가락만 빌려 새로 씀'};
+const el=(t,p={},...c)=>{const e=document.createElement(t);for(const k in p)k.startsWith('aria')||k==='role'?e.setAttribute(k,p[k]):e[k]=p[k];e.append(...c);return e},mm=t=>`${t/60|0}:${String(t%60|0).padStart(2,'0')}`;
+const P='<svg viewBox="0 0 20 20"><path d="M5 2.500v15l12.500-7.500z"/></svg>',Q='<svg viewBox="0 0 20 20"><path d="M4 3h4v14H4zM12 3h4v14h-4z"/></svg>';
+const works=[...new Set(S.flatMap(s=>s.src.map(x=>x[0])))];$('intro').textContent=`차이콥스키의 작품 ${works.length}편에서 가져온 ${S.length}곡입니다. 곡마다 어떤 원곡이 들어갔는지 적었습니다.`;
+let cur=0,drag=false,want=null,filt=null;const row={};
+L.forEach((l,i)=>{const box=el('div');for(const s of l.songs){const go=el('button',{className:'go',innerHTML:P,onclick:()=>pick(S.indexOf(s)),'aria-label':s.title+' 재생'});
+ const r=el('article',{className:'song',id:s.id},go,el('div',{},el('button',{className:'t',onclick:()=>pick(S.indexOf(s))},el('b',{textContent:s.title}),el('span',{textContent:s.sub})),el('span',{className:'k '+s.kind,textContent:K[s.kind]}),el('dl',{},el('dt',{textContent:'들어간 원곡'}),el('dd',{},...s.src.map(([w,p])=>el('div',{},el('strong',{textContent:w}),' '+p))),el('dt',{textContent:'새로 지은 것'}),el('dd',{textContent:s.new}))),el('span',{className:'len',textContent:mm(s.sec)}));row[s.id]={r,go};box.append(r)}
+ const sec=el('section',{},el('div',{className:'land'},el('h2',{textContent:l.land}),el('p',{textContent:l.theme})),box);sec.style.setProperty('--c',C[i]);$('list').append(sec)});
+const setF=w=>{filt=w;[...$('works').children].forEach(b=>b.setAttribute('aria-pressed',(b.dataset.w||null)===w));for(const s of S)row[s.id].r.hidden=!!w&&!s.src.some(x=>x[0]===w);for(const x of $('list').children)x.hidden=![...x.querySelectorAll('.song')].some(y=>!y.hidden)};
+$('works').append(...[null,...works].map(w=>{const b=el('button',{textContent:w??'모두',onclick:()=>setF(w)});if(w)b.dataset.w=w;return b}));setF(null);
+const shown=()=>S.filter(s=>!row[s.id].r.hidden),step=d=>{const v=shown(),i=v.indexOf(S[cur]);return S.indexOf(v[(i+d+v.length)%v.length])};
+function load(i,at=0){row[S[cur].id].r.classList.remove('on');cur=i;const s=S[i];want=at;a.src=`audio/${s.id}.mp3`;row[s.id].r.classList.add('on');$('now').replaceChildren(s.title,el('small',{textContent:s.land}));$('secs').replaceChildren(...(s.sections.length>1?s.sections:[]).map(([t,n])=>el('button',{textContent:n,onclick:()=>{seek(t);run()}})));$('secs').scrollLeft=0;history.replaceState(null,'','#'+s.id);document.title=s.title+' · 차이콥스키로 만든 게임 음악';
+ if('mediaSession'in navigator)navigator.mediaSession.metadata=new MediaMetadata({title:s.title,artist:'차이콥스키 / 오로지게임즈',album:s.land});draw()}
+const len=()=>isFinite(a.duration)&&a.duration?a.duration:S[cur].sec,now=()=>want??a.currentTime;
+function run(){a.play().catch(e=>{if(e.name==='AbortError')return;say(e.name==='NotAllowedError'?'재생을 눌러 주세요':'소리를 받지 못했습니다. 다시 눌러 주세요')})}
+function seek(t){t=Math.max(0,Math.min(len()-.1,t));if(a.readyState>=1){want=null;a.currentTime=t}else want=t;draw()}
+a.onloadedmetadata=()=>{if(want){const t=want;want=null;a.currentTime=t}else want=null};
+function pick(i){if(i===cur&&a.getAttribute('src')&&!a.paused)return a.pause();if(i!==cur||!a.getAttribute('src'))load(i);run()}
+function draw(){const s=S[cur],t=now();for(const x of S){const on=x===s&&!a.paused,g=row[x.id].go;if(g.dataset.on!==String(on)){g.dataset.on=on;g.innerHTML=on?Q:P;g.setAttribute('aria-label',x.title+(on?' 멈춤':' 재생'))}}$('play').textContent=a.paused?'재생':'멈춤';if(!drag){$('pos').value=t/len()*1000;$('time').textContent=`${mm(t)} / ${mm(len())}`}let k=-1;s.sections.forEach(([x],i)=>{if(x<=t+.05)k=i});[...$('secs').children].forEach((b,i)=>b.setAttribute('aria-current',i===k))}
+a.ontimeupdate=a.onplay=a.onpause=draw;a.onended=()=>{load(step(1));run()};
+$('play').onclick=()=>{a.paused?run():a.pause()};$('prev').onclick=()=>{load(step(-1));run()};$('next').onclick=()=>{load(step(1));run()};$('back').onclick=()=>seek(now()-10);$('fwd').onclick=()=>seek(now()+10);
+$('pos').oninput=()=>{drag=true;$('time').textContent=`${mm($('pos').value/1000*len())} / ${mm(len())}`};$('pos').onchange=()=>{drag=false;seek($('pos').value/1000*len())};
+let mt;const say=t=>{$('msg').textContent=t;$('msg').classList.add('show');clearTimeout(mt);mt=setTimeout(()=>$('msg').classList.remove('show'),2200)};
+$('share').onclick=async()=>{const u=location.href;try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)await navigator.share({title:document.title,url:u});else{await navigator.clipboard.writeText(u);say('이 곡 링크를 복사했습니다')}}catch(e){if(e.name!=='AbortError')say(u)}};
+if('mediaSession'in navigator)for(const[k,f]of[['play',run],['pause',()=>a.pause()],['previoustrack',()=>$('prev').click()],['nexttrack',()=>$('next').click()],['seekto',e=>seek(e.seekTime)]])try{navigator.mediaSession.setActionHandler(k,f)}catch{}
+addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey)return;if(e.key===' '&&!e.target.closest('button,a')){e.preventDefault();$('play').click()}else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(now()+(e.key==='ArrowLeft'?-5:5))}});
+const h=Math.max(0,S.findIndex(s=>'#'+s.id===location.hash)),linked=!!location.hash&&S.some(s=>'#'+s.id===location.hash);load(h);if(linked)row[S[h].id].r.scrollIntoView({block:'center'});window.__m={S,a,get cur(){return S[cur].id}};
+</script></body></html>
